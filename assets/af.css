@@ -376,6 +376,21 @@
       vertical-align: middle;
       filter: grayscale(0.15);
     }
+    .sponsor-logos {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 0.4rem 2.2rem;
+    }
+    /* Anthropic's wordmark has no background: give it the white panel the PNG logos have */
+    .sponsors img.wordmark {
+      height: 100px;
+      width: auto;
+      padding: 38px 16px;
+      background: #fff;
+      filter: none;
+    }
 
     /* ── Footer ── */
     footer {
@@ -443,7 +458,11 @@
     .backers { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 10px 14px; margin-top: 24px;
       font-size: 0.74rem; color: var(--text-light); text-transform: uppercase; letter-spacing: 0.08em; }
     .backers img { height: 52px; width: auto; background: #fff; padding: 6px 10px; border-radius: 6px; border: 1px solid var(--border); }
+    .backers img.wordmark { padding: 18px 14px; }
     .backers .sep { width: 10px; }
+    /* keep each label with its own logos when the strip wraps */
+    .backers .grp { display: inline-flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 10px 14px; }
+    @media (max-width: 600px) { .backers .grp > span { flex-basis: 100%; } .backers .sep { display: none; } }
     .hero-sub .hero-mark { max-width: 250px; }
     .hero-sub h1 { font-size: 2rem; }
     .container.wide { max-width: 1120px; }

@@ -1,7 +1,7 @@
 # AgentForge website
 
 Source of https://agentforge.groundstate.sg/, the site of AgentForge, an open, co-created community of scientists who build AI agents for research.
-It grew from AgentForge 2026, a hands-on workshop at Nanyang Technological University, Singapore (15–19 November 2026), supported by Schmidt Sciences.
+It grew from AgentForge 2026, a hands-on workshop at Nanyang Technological University, Singapore (15–19 November 2026), supported by Schmidt Sciences and Anthropic.
 
 - `index.html`: home page
 - `showcase.html`: public workshop materials and hackathon projects

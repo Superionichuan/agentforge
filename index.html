@@ -4,11 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>AgentForge — AI Agents as Scientific Research Assistants</title>
-  <meta name="description" content="AgentForge is an open community of scientists who build AI agents for research, test them, and judge when to trust them. It began with a hands-on workshop at NTU Singapore, 15–19 November 2026, supported by Schmidt Sciences.">
+  <meta name="description" content="AgentForge is an open community of scientists who build AI agents for research, test them, and judge when to trust them. It began with a hands-on workshop at NTU Singapore, 15–19 November 2026, supported by Schmidt Sciences and Anthropic.">
   <link rel="canonical" href="https://agentforge.groundstate.sg/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="AgentForge — AI Agents as Scientific Research Assistants">
-  <meta property="og:description" content="AgentForge is an open community of scientists who build AI agents for research, test them, and judge when to trust them. It began with a hands-on workshop at NTU Singapore, 15–19 November 2026, supported by Schmidt Sciences.">
+  <meta property="og:description" content="AgentForge is an open community of scientists who build AI agents for research, test them, and judge when to trust them. It began with a hands-on workshop at NTU Singapore, 15–19 November 2026, supported by Schmidt Sciences and Anthropic.">
   <meta property="og:url" content="https://agentforge.groundstate.sg/">
   <meta property="og:image" content="https://agentforge.groundstate.sg/assets/og-image.png">
   <meta name="twitter:card" content="summary_large_image">
@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/af.css">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "EducationEvent", "name": "AgentForge: Hands-on Workshop on AI Agents as Scientific Research Assistants", "startDate": "2026-11-15", "endDate": "2026-11-19", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "Place", "name": "Nanyang Executive Centre (NEC), Nanyang Technological University", "address": {"@type": "PostalAddress", "addressLocality": "Singapore", "addressCountry": "SG"}}, "organizer": {"@type": "Organization", "name": "AgentForge organising team", "url": "https://agentforge.groundstate.sg/"}, "sponsor": {"@type": "Organization", "name": "Schmidt Sciences", "url": "https://www.schmidtsciences.org"}, "url": "https://agentforge.groundstate.sg/", "image": "https://agentforge.groundstate.sg/assets/og-image.png", "description": "AgentForge is an open community of scientists who build AI agents for research, test them, and judge when to trust them. It began with a hands-on workshop at NTU Singapore, 15–19 November 2026, supported by Schmidt Sciences."}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "EducationEvent", "name": "AgentForge: Hands-on Workshop on AI Agents as Scientific Research Assistants", "startDate": "2026-11-15", "endDate": "2026-11-19", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "Place", "name": "Nanyang Executive Centre (NEC), Nanyang Technological University", "address": {"@type": "PostalAddress", "addressLocality": "Singapore", "addressCountry": "SG"}}, "organizer": {"@type": "Organization", "name": "AgentForge organising team", "url": "https://agentforge.groundstate.sg/"}, "sponsor": [{"@type": "Organization", "name": "Schmidt Sciences", "url": "https://www.schmidtsciences.org"}, {"@type": "Organization", "name": "Anthropic", "url": "https://www.anthropic.com"}], "url": "https://agentforge.groundstate.sg/", "image": "https://agentforge.groundstate.sg/assets/og-image.png", "description": "AgentForge is an open community of scientists who build AI agents for research, test them, and judge when to trust them. It began with a hands-on workshop at NTU Singapore, 15–19 November 2026, supported by Schmidt Sciences and Anthropic."}</script>
   <link rel="stylesheet" href="assets/vendor/asciinema-player/asciinema-player.css">
 </head>
 <body>
@@ -78,9 +78,9 @@
         <li><b>4</b><span>hackathon projects on GitHub</span></li>
       </ul>
       <div class="backers">
-        <span>Sponsored by</span><img src="assets/schmidt-logo.png" alt="Schmidt Sciences">
+        <span class="grp"><span>Sponsored by</span><img src="assets/schmidt-logo.png" alt="Schmidt Sciences"><img class="wordmark" src="assets/anthropic-logo.svg" alt="Anthropic"></span>
         <span class="sep"></span>
-        <span>Supported by</span><img src="assets/ntu-logo.png" alt="Nanyang Technological University, Singapore">
+        <span class="grp"><span>Supported by</span><img src="assets/ntu-logo.png" alt="Nanyang Technological University, Singapore"></span>
       </div>
     </div>
   </header>
@@ -292,9 +292,11 @@
       <div class="sponsors-grid">
         <div class="sponsor-col">
           <h2>Sponsored By</h2>
-          <div>
+          <div class="sponsor-logos">
             <a href="https://www.schmidtsciences.org/" target="_blank" rel="noopener noreferrer">
-            <img src="assets/schmidt-logo.png" alt="Schmidt Sciences"></a></div>
+            <img src="assets/schmidt-logo.png" alt="Schmidt Sciences"></a>
+            <a href="https://www.anthropic.com/" target="_blank" rel="noopener noreferrer">
+            <img class="wordmark" src="assets/anthropic-logo.svg" alt="Anthropic"></a></div>
         </div>
         <div class="sponsor-col">
           <h2>Supported By</h2>
@@ -336,7 +338,7 @@
       </div>
     </div>
     <div class="fine">
-      <p>&copy; 2026 AgentForge. Hosted at Nanyang Technological University, Singapore. Sponsored by Schmidt Sciences.</p>
+      <p>&copy; 2026 AgentForge. Hosted at Nanyang Technological University, Singapore. Sponsored by Schmidt Sciences and Anthropic.</p>
       <p>In one of our photos and would like it removed? Email <a href="mailto:agentforge@groundstate.sg">agentforge@groundstate.sg</a>.</p>
       <p>Site design adapted from the <a href="https://agentforgeworkshop.github.io/workshop-site/">original workshop website</a> by the AgentForge organising team.</p>
     </div>
